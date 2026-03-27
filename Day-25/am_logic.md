@@ -71,4 +71,4 @@ From `describe()` we can get:
 ### AI Evaluation
 - The AI explanation is correct.
 - It includes the major EDA steps in a meaningful order.
-- It would be stronger if it added practical Pandas code snippets.
+- It would be stronger if it added practical Pandas code snippets.  
